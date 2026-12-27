@@ -1,0 +1,7 @@
+Angular is a full-featured front-end framework for building web applications.
+
+Built with TypeScript
+Uses components and templates
+Includes routing, forms, HTTP, and dependency injection
+Supports standalone APIs (no NgModules needed)
+Works great for single-page applications (SPAs)
