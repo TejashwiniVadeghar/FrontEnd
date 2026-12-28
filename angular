@@ -32,4 +32,9 @@ package.json - Scripts and dependencies.
 
 
 
+A component is a class that controls a view (its template).
+Each component has a selector (e.g., app-root) that you place in HTML.
+The root component renders inside index.html's <app-root>.
+
+
 
